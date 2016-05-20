@@ -1,3 +1,5 @@
+This guide assumes you already have `git-flow` installed. If not, install it: `brew install git-flow`.
+
 #### 1. Make sure Git Flow is initialized for the repo
 - running `git flow init` will tell you if it's already initialized
 ```
